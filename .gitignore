@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/cache/
+.npm/
+
+# Build output
+dist/
+build/
+out/
+*.tsbuildinfo
+.vite/
+
+# Environment & secrets (jaga .env.example tetap ter-commit)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Cache
+.cache/
+.eslintcache
+.parcel-cache/
+.temp/
+.tmp/
+
+# Upload / data lokal
+uploads/
+*.sqlite
+*.sqlite3
+*.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Git
+.git/
